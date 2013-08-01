@@ -1,1 +1,3 @@
 Welcome to the drs-sufia-app wiki!
+
+[Using Modernizr with Rails](http://blog.endpoint.com/2013/05/using-modernizr-with-rails-asset.html)
