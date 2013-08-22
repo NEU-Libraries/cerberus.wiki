@@ -6,5 +6,15 @@ Welcome to the drs-sufia-app wiki!
 * [Lesson: indexing hydra rights metadata into solr](https://github.com/projecthydra/hydra-head/wiki/Lesson:-indexing-hydra-rights-metadata-into-solr)
 * [Custom Validations.  We'll need these for all of our data streams, probably.](http://stackoverflow.com/questions/11736786/rails-3-custom-validation)
 * [Validation without ActiveRecord.  Important for us.](http://stackoverflow.com/questions/9816866/ruby-on-rails-how-to-validate-a-model-without-active-record)
+* Creating a noid - `@batch_noid = Sufia::Noid.noidify(Sufia::IdService.mint)`
 
-* Creating a noid - @batch_noid = Sufia::Noid.noidify(Sufia::IdService.mint) 
+### Creating the first parent collection on an empty repository
+```irb
+Loading development environment (Rails 3.2.13)
+irb(main):001:0>  a = NuCollection.new(pid: 'neu:1', identifier: 'neu:1', title: 'Root Collection')
+=> #<NuCollection pid:"neu:1", nu_title:["Root Collection"], nu_description:[""], nu_identifier:["neu:1"], depositor:nil>
+irb(main):002:0>  a.rightsMetadata.permissions({group: 'public'}, 'read')
+=> "read"
+irb(main):003:0> a.save!
+=> true
+```
