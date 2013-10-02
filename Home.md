@@ -26,8 +26,8 @@ irb(main):004:0> a.save!
 ### Pushing to Repository Dev server
 repositorydev.neu.edu has now been setup so that it contains a remote git location, just like how we use GitHub. This is beneficial for two reasons.
 
-1) No more worrying when GitHub goes down.
-2) It has been setup so that when you push to the server (to which I will refer to colloquially as repdev) it then updates repositorydev.neu.edu. Currently, all it does is cd into the working copy and do a git pull. Any changes that require a restart of the rails server will need to be done manually.
+1. No more worrying when GitHub goes down.
+2. It has been setup so that when you push to the server (to which I will refer to colloquially as repdev) it then updates repositorydev.neu.edu. Currently, all it does is cd into the working copy and do a git pull. Any changes that require a restart of the rails server will need to be done manually.
 
 To utilize this, some changes need to made to your local git config.
 
