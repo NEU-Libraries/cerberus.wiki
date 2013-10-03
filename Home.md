@@ -10,7 +10,7 @@ Welcome to the drs-sufia-app wiki!
 * Use this to write a basic pre-push hook that will only allow you to push your changes if you've got a fully passing test suite: http://lostechies.com/jasonmeridth/2009/09/10/git-local-pre-commit-hook/ Note that you'll need Git 1.8.2 or later to use this.  You may also want to change the last line from 'rake' to 'rake smoke_test', as this will run a considerably snappier custom subset of tests over the items most likely to change.  If you fiddle with jobs remember to actually test those changes.
 * [Relevant to Departments](http://stackoverflow.com/questions/5107386/single-controller-multiple-inherited-classes-rails-3).
 * There is now a rake task to do a smoke_test and push to github and repositorydev - it is 'rake push_all'
-    * To use this, you'll want to undo the pre-push hook. The advantage is that you only test once, and if it passes, will it push to github and repositorydev. (Saving time, and safer than 'git push all develop' which pushes regardless of the exit code, due to some quirk I've yet to figure out)  
+    * The advantage is that you only test once, and if it passes, will it push to github and repositorydev.
 
 ### Creating the first parent collection on an empty repository
 ```irb
@@ -37,20 +37,6 @@ To add repdev by itself:
 
 ```
 git remote add repdev ssh://drs@repositorydev.neu.edu/home/drs/drs.git
-```
-
-To make a new remote called 'all' so as to only run through tests once (saving time) and to keep GitHub and RepDev in sync, add this to .git/config
-
-```
-[remote "all"]
-    url = git@github.com:nu-lts/drs.git
-    url = ssh://drs@repositorydev.neu.edu/home/drs/drs.git
-```
-
-An example push after these changes
-
-```
-git push all develop
 ```
 
 N.B. You may notice that the url for the repdev git connection is done with ssh. This means you will be prompted to put in the drs user password. This is super easy to fix! This one liner adds your public key to the server.
