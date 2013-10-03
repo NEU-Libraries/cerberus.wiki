@@ -51,7 +51,8 @@ An example push after these changes
 git push all develop
 ```
 
-N.B. You may notice that the url for the repdev git connection is done with ssh. This means you will be prompted to put in the drs user password. There are two ways to make this less painful.
+N.B. You may notice that the url for the repdev git connection is done with ssh. This means you will be prompted to put in the drs user password. This is super easy to do!
 
-* Use keepassx with hotkey patch for OSX - http://www.keepassx.org/forum/viewtopic.php?t=1920
-* Update ssh with drs@repositorydev.neu.edu to allow for the use of paired keys (I'm looking into that - David)
+```
+ssh-copy-id drs@repositorydev.neu.edu
+```
