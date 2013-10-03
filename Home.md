@@ -51,7 +51,7 @@ An example push after these changes
 git push all develop
 ```
 
-N.B. You may notice that the url for the repdev git connection is done with ssh. This means you will be prompted to put in the drs user password. This is super easy to do!
+N.B. You may notice that the url for the repdev git connection is done with ssh. This means you will be prompted to put in the drs user password. This is super easy to fix! This one liner adds your public key to the server.
 
 ```
 ssh-copy-id drs@repositorydev.neu.edu
