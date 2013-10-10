@@ -21,6 +21,7 @@ For example:
 * `As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption`
 
 * `As a user, I want to be able to browse the repository by university hierarchy`
+  * Patrick: I've made some departments off of neu:1 on repositorydev, does this meet your expectations of "browsing"? - http://repositorydev.neu.edu/departments/neu:1 - David
 
 * `As a user, I want to be able to browse the repository by contributing faculty member`
 
