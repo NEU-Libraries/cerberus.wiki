@@ -1,0 +1,17 @@
+This is not a full spec, but it'd be nice to have an outline of what's expected for the end of October demo.
+
+Anyone can, and should, contribute to this page. Stories should take the form of something like this:
+
+`As an [actor] I want [action] so that [achievement]`
+
+For example:
+
+`As a Department Head, I want to see a list of the department staff, so that I can see their publications`
+
+### Stories that must be met for October demo
+
+`As a user, I want to be able to set the permissions on my uploads, so that I can control who sees my items`
+
+`As an employee, I want to upload publications, so that they are listed in my department`
+
+`As a user, I want to be able to search for items by relevant terms, so that I can easily find what I'm looking for`
