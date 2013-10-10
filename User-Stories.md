@@ -19,3 +19,7 @@ For example:
 `As a user, when I upload a word document I want it to be converted to PDF, for ease of consumption` &#10003;
 
 `As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption`
+
+'As a user, I want to be able to browse the repository by university hierarchy'
+
+'As a user, I want to be able to browse the repository by contributing faculty member
