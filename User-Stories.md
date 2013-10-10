@@ -10,12 +10,12 @@ For example:
 
 ### Stories that must be met for October demo
 
-`As a user, I want to be able to set the permissions on my uploads, so that I can control who sees my items`
+`As a user, I want to be able to set the permissions on my uploads, so that I can control who sees my items` &#10003;
 
 `As an employee, I want to upload publications, so that they are listed in my department`
 
 `As a user, I want to be able to search for items by relevant terms, so that I can easily find what I'm looking for`
 
-`As a user, when I upload a word document I want it to be converted to PDF, for ease of consumption`
+`As a user, when I upload a word document I want it to be converted to PDF, for ease of consumption` &#10003;
 
-`As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption`
+`As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption` &#10003;
