@@ -18,4 +18,4 @@ For example:
 
 `As a user, when I upload a word document I want it to be converted to PDF, for ease of consumption` &#10003;
 
-`As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption` &#10003;
+`As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption`
