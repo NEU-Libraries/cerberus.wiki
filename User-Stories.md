@@ -20,6 +20,6 @@ For example:
 
 `As a user, when I upload an excel file I want it to be converted to CSV, for ease of consumption`
 
-'As a user, I want to be able to browse the repository by university hierarchy'
+`As a user, I want to be able to browse the repository by university hierarchy`
 
-'As a user, I want to be able to browse the repository by contributing faculty member
+`As a user, I want to be able to browse the repository by contributing faculty member`
