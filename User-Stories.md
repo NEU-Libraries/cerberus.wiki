@@ -27,4 +27,4 @@ For example:
 
   * We have a staff listing page for departments, but currently have not implemented a mechanism to tie a new employee to a Department, as this is pending on shibboleth - David
 
-* I don't think we can use Shibboleth for department-individual bindings.  I think this should be part of a registration process. -- P
+  * I don't think we can use Shibboleth for department-individual bindings.  I think this should be part of a registration process. -- P
