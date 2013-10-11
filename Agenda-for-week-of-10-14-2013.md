@@ -3,6 +3,7 @@
 ##Items to address: 
 
 1.  How do we actually want search to work?  Addressed by [this ticket](https://github.com/nu-lts/drs/issues/96).
+  a.  Should Collections and Departments be indexed objects?  Employees?
 
 2.  cCLA and iCLA signing. 
 
