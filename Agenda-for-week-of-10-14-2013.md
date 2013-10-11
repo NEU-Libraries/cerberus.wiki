@@ -1,4 +1,4 @@
-<small>The thought occurs that an agenda that everyone can see/add to before meetings with Patrick might have some use.  Throwing this up here and seeing if it sticks.</small>
+<sub>The thought occurs that an agenda that everyone can see/add to before meetings with Patrick might have some use.  Throwing this up here and seeing if it sticks.</sub>
 
 ##Items to address: 
 
