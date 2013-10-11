@@ -2,6 +2,8 @@
 
 ##Items to address: 
 
-1.  How do we actually want search to work?  Addressed by [this ticket](https://github.com/nu-lts/drs/issues/96).  
+1.  How do we actually want search to work?  Addressed by [this ticket](https://github.com/nu-lts/drs/issues/96).
 
-2.  Shibboleth 
+2.  cCLA and iCLA signing. 
+
+3.  Shibboleth 
