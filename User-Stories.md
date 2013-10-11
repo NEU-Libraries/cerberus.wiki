@@ -30,4 +30,5 @@ For example:
   * I don't think we can use Shibboleth for department-individual bindings.  I think this should be part of a registration process. -- P
 
  `As a user I would like to easily see all the collections I own`
+
  `As a user I would like to easily see all the objects I own`
