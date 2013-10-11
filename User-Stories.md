@@ -33,6 +33,6 @@ For example:
 
 * `As a user I would like to easily see all the objects I own`
 
-* `As a user I would like to save groups of objects for later review (aggregations)'
+* `As a user I would like to save groups of objects for later review (aggregations)`
 
-* `As a user I would like to be able to produce a shopping cart, and mark items for a bulk download'
+* `As a user I would like to be able to produce a shopping cart, and mark items for a bulk download`
