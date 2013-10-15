@@ -4,7 +4,7 @@
 
 1.  How do we actually want search to work?  Addressed by [this ticket](https://github.com/nu-lts/drs/issues/96).  Should Collections and Departments be indexed objects?  Employees?
 
-2.  cCLA and iCLA signing. 
+2.  ~~cCLA and iCLA signing.~~ Shelved until Counsel looks at it.  
 
 3.  Shibboleth 
 
