@@ -7,3 +7,5 @@
 2.  cCLA and iCLA signing. 
 
 3.  Shibboleth 
+
+4.  User Stories now mention allowing users to see all collections and objects that they own.  Is the 'my_stuff' route acceptable for this?
