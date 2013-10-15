@@ -10,7 +10,7 @@ Welcome to the drs-sufia-app wiki!
 * Creating a noid - `@batch_noid = Sufia::Noid.noidify(Sufia::IdService.mint)`
 * Use this to write a basic pre-push hook that will only allow you to push your changes if you've got a fully passing test suite: http://lostechies.com/jasonmeridth/2009/09/10/git-local-pre-commit-hook/ Note that you'll need Git 1.8.2 or later to use this.  You may also want to change the last line from 'rake' to 'rake smoke_test', as this will run a considerably snappier custom subset of tests over the items most likely to change.  If you fiddle with jobs remember to actually test those changes.
 * [Relevant to Departments](http://stackoverflow.com/questions/5107386/single-controller-multiple-inherited-classes-rails-3).
-* There is now a rake task to do a smoke_test and push to github and repositorydev - it is 'rake push_all'
+* There is now a rake task to do a smoke_test and push to github and repositorydev - it is `rake push_all`
     * The advantage is that you only test once, and if it passes, will it push to github and repositorydev.
 
 ### Creating the first parent collection on an empty repository
