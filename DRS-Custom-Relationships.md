@@ -4,4 +4,5 @@ This relationship is used to create a link between an object and its secondary a
 ### drs:isDatasetFor
 ### drs:isFigureFor
 ### drs:isInstructionalMaterialFor
+### drs:isSupplementalMaterialFor
 ### drs:isTranscriptionOf
