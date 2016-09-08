@@ -1,4 +1,4 @@
-By running `vagrant up`, Loris is installed at localhost:8080/loris (you will only see a simple txt file there)
+By running `vagrant up`, Loris is installed at `localhost:8080/loris` (you will only see a simple txt file there)
 
 ### Install Info
 The install is located at `/opt/loris`
@@ -7,8 +7,8 @@ Should you need to make a change to the loris conf, make the change and then run
 You will likely need to restart apache after that (`service httpd restart`)
 
 ### Looking at Things
-* To view an items info.json go to localhost:8080/loris/[insert PID here]
-* To view the full sized jpeg go to http://localhost:8080/loris/[insert PID here]/full/full/0/default.jpg
+* To view an items info.json go to `localhost:8080/loris/[insert PID here]`
+* To view the full sized jpeg go to `http://localhost:8080/loris/[insert PID here]/full/full/0/default.jpg`
 It's important to note that the PID is for the master object not the core_file
 
 ### Issues
