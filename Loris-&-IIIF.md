@@ -1,4 +1,5 @@
-By running `vagrant up`, Loris is installed at `localhost:8080/loris` (you will only see a simple txt file there)
+By running `vagrant up`, Loris is installed at `localhost:8080/loris` (you will only see a simple txt file there) (Worth noting that vagrant provision on an existing vagrant seemed to go funky so I had to destroy and re-up)
+
 
 ### Install Info
 * The install is located at `/opt/loris`
