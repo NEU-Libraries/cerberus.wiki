@@ -9,7 +9,7 @@ By running `vagrant up`, Loris is installed at `localhost:8080/loris` (you will 
 ### Looking at Things
 * To view an items info.json go to `localhost:8080/loris/[insert PID here]`
 * To view the full sized jpeg go to `http://localhost:8080/loris/[insert PID here]/full/full/0/default.jpg`
-It's important to note that the PID is for the master object not the core_file
+* It's important to note that the PID is for the master object not the core_file
 
 ### Issues
 * Should you encounter issues with the Loris install, check the loris log at `/var/log/loris/`
